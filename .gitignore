@@ -1,0 +1,17 @@
+# Build artifacts
+/target/
+*.pdb
+*.ilk
+*.obj
+
+# Scratch / temporary prototypes & pair-work intermediates
+/.scratch/
+*.tmp
+*.log
+
+# OS / IDE
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
